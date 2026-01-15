@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard Quản lý TTYT Tịnh Biên",
+  "description": "Một ứng dụng Dashboard quản lý toàn diện cho Trung tâm Y tế Tịnh Biên, giúp theo dõi tiến độ thực hiện chỉ tiêu chuyên môn và doanh thu, phân tích hiệu quả hoạt động và quản lý chi tiết.",
+  "requestFramePermissions": []
+}
